@@ -6,7 +6,7 @@
 - [Support and Issues](#support-and-issues)
 
 ## Introduction
-The E-Collection Quick Update app provides an easy way to update the [supported fields](#selected-fields) in a set of e-collections. 
+The E-Collection Quick Update app provides an easy way to update the [supported fields](#supported-fields) in a set of e-collections. 
 
 ## Selecting E-Collections
 To select the records you wish to update, navigate to a list of e-collections in Alma. You can use the "Check/Uncheck All" box to select all of the records on the displayed page. As you page through the results in Alma, the app remembers the records you selected. Once you've selected all of the desired records, click the "Update E-Collections" button.
@@ -27,8 +27,21 @@ For each field you'd like to update, select the action (i.e. clear, replace). Th
 |Access Type|Replace|Current, Current & Perpetual, Perpetual|
 |Counter Platform|Replace|List of defined counter platforms|
 |License|Replace|List of defined licenses|
+|Library|Replace|List of libraries|
+|Selective subscription|Replace|Yes, no|
+|Suppress from CDI|Replace|Yes, no|
 |Activation Date|Clear, Replace|Date|
 |Expected Date|Clear, Replace|Date|
+
+The following e-service level fields are supported:
+|Field|Options|Notes|
+|-----|-------|-----|
+|Internal Description|Clear, Replace, Append|Free Text|
+|Public Description|Clear, Replace, Append|Free Text|
+|Activate new portfolios|Replace|Yes, no|
+|Service temporarily unavailable|Replace|Yes, no|
+|Service unavailable reason|Clear, Replace, Append|Free Text|
+|Service unavailable date|Clear, Replace|Date|
 
 ![Update Records](images/update-e-collections.png)
 
