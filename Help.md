@@ -33,17 +33,22 @@ For each field you'd like to update, select the action (i.e. clear, replace). Th
 |Activation Date|Clear, Replace|Date|
 |Expected Date|Clear, Replace|Date|
 
+![Update Records](images/update-e-collections.png)
+
 The following e-service level fields are supported:
 |Field|Options|Notes|
 |-----|-------|-----|
 |Internal Description|Clear, Replace, Append|Free Text|
 |Public Description|Clear, Replace, Append|Free Text|
+|Authentication Note|Clear, Replace, Append|Free Text|
+|Proxy enabled|Replace|Yes,  no|
+|Proxy Selected|Clear, Replace|List of defined proxies|
 |Activate new portfolios|Replace|Yes, no|
 |Service temporarily unavailable|Replace|Yes, no|
 |Service unavailable reason|Clear, Replace, Append|Free Text|
 |Service unavailable date|Clear, Replace|Date|
 
-![Update Records](images/update-e-collections.png)
+![Update Records](images/update-e-services.png)
 
 ## Support and Issues
 If you need help with this app, you can open an [issue in Github](https://github.com/ExLibrisGroup/alma-e-collection-quick-update/issues).
