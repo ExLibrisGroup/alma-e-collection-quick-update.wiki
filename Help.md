@@ -20,6 +20,8 @@ For each field you'd like to update, select the action (i.e. clear, replace). Th
 |Field|Options|Notes|
 |-----|-------|-----|
 |Internal Description|Clear, Replace, Append|Free Text|
+|Authentication Note|Clear, Replace, Append|Free Text|
+|Public Note|Clear, Replace, Append|Free Text|
 |Proxy enabled|Replace|Yes,  no|
 |Free|Replace|Free, not free|
 |Proxy Selected|Clear, Replace|List of defined proxies|
@@ -45,7 +47,12 @@ The following e-service level fields are supported:
 |Authentication Note|Clear, Replace, Append|Free Text|
 |Proxy enabled|Replace|Yes,  no|
 |Proxy Selected|Clear, Replace|List of defined proxies|
+|Activation Status|Replace|Available, Not Available|
 |Activate new portfolios|Replace|Yes, no|
+|URL type (override)|Replace|Parameter, Dynamic|
+|Parser (override)|Clear, Replace, Append|Free Text|
+|Parser parameters (override)|Clear, Replace, Append|Free Text|
+|Dynamic URL (override)|Clear, Replace, Append|Free Text|
 |Service temporarily unavailable|Replace|Yes, no|
 |Service unavailable reason|Clear, Replace, Append|Free Text|
 |Service unavailable date|Clear, Replace|Date|
