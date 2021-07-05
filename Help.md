@@ -32,6 +32,8 @@ For each field you'd like to update, select the action (i.e. clear, replace). Th
 |Suppress from CDI|Replace|Yes, no|
 |Activation Date|Clear, Replace|Date|
 |Expected Date|Clear, Replace|Date|
+|Is selective|Replace|Yes, no|
+|Is suppressed from CDI|Replace|Yes, no|
 
 ![Update Records](images/update-e-collections.png)
 
@@ -47,6 +49,8 @@ The following e-service level fields are supported:
 |Service temporarily unavailable|Replace|Yes, no|
 |Service unavailable reason|Clear, Replace, Append|Free Text|
 |Service unavailable date|Clear, Replace|Date|
+|Active from date|Clear, replace|Date|
+|Active to date|Clear, replace|Date|
 
 ![Update Records](images/update-e-services.png)
 
