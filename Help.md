@@ -29,6 +29,7 @@ For each field you'd like to update, select the action (i.e. clear, replace). Th
 |Access Type|Replace|Current, Current & Perpetual, Perpetual|
 |Counter Platform|Replace|List of defined counter platforms|
 |License|Replace|List of defined licenses|
+|Public Access Model|Clear, Replace|List of defined public access models|
 |Library|Replace|List of libraries|
 |Selective subscription|Replace|Yes, no|
 |Suppress from CDI|Replace|Yes, no|
@@ -53,9 +54,10 @@ The following e-service level fields are supported:
 |Parser (override)|Clear, Replace, Append|Free Text|
 |Parser parameters (override)|Clear, Replace, Append|Free Text|
 |Dynamic URL (override)|Clear, Replace, Append|Free Text|
-|Service temporarily unavailable|Replace|Yes, no|
-|Service unavailable reason|Clear, Replace, Append|Free Text|
-|Service unavailable date|Clear, Replace|Date|
+|Display service temporarily unavailable message|Replace|Yes, no|
+|Service unavailablity display message|Clear, Replace, Append|Free Text|
+|Display unavailable message from date|Clear, Replace|Date|
+|Display unavailable message until date|Clear, Replace|Date|
 |Active from date|Clear, replace|Date|
 |Active to date|Clear, replace|Date|
 
