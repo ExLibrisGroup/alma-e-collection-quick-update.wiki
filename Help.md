@@ -37,6 +37,7 @@ For each field you'd like to update, select the action (i.e. clear, replace). Th
 |Expected Date|Clear, Replace|Date|
 |Is selective|Replace|Yes, no|
 |Is suppressed from CDI|Replace|Yes, no|
+|Delete removed portfolios|Replace|Yes, no (Supported as of May 2025 release)|
 
 ![Update Records](images/update-e-collections.png)
 
